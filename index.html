@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Farmer Market Place</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">Farmer Market Place</div>
+      <nav class="nav">
+        <a href="#/home" class="nav-link">Home</a>
+        <a href="#/shop" class="nav-link">Shop</a>
+        <a href="#/sell" class="nav-link">Sell</a>
+        <a href="#/orders" class="nav-link">Orders</a>
+        <a href="#/admin" class="nav-link">Admin</a>
+        <span id="auth-area" class="nav-link"></span>
+        <button id="cartBtn" class="cart-btn">Cart (<span id="cartCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-card">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer container">© Farmer Market Place — Demo (local storage)</footer>
+  <script src="app.js"></script>
+</body>
+</html>
